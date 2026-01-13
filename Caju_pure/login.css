@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* KIRI */
+.left {
+  width: 40%;
+  padding: 60px;
+  background: #ffffff;
+}
+
+.logo {
+  width: 160px;
+  margin-bottom: 40px;
+}
+
+.left h1 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.left p {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+select,
+input {
+  border: none;
+  border-bottom: 2px solid #4f772d;
+  padding: 10px 5px;
+  font-size: 16px;
+  margin-bottom: 25px;
+  outline: none;
+}
+
+/* BUTTON */
+.login-btn {
+  background: #2d4a14;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.google-btn {
+  background: #eaeaea;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* KANAN */
+.right {
+  width: 60%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product {
+  width: 55%;
+}
